@@ -1,3 +1,4 @@
+
 # 1. PlayWright
 
 Là 1 FrameWork để thực hiện automation

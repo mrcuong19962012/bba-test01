@@ -1,3 +1,4 @@
+
 # 1. Variable Scope
 
 Phạm vi của biến là phạm vi mà biến có thể truy cập
